@@ -1,0 +1,4 @@
+Name,Math,Science,English,Math_Normalized,Gender_Female,Gender_Male,Total,Status
+Amit,85,92,75,0.5833333333333334,0,1,252,Pass
+Sagar,90,88,85,1.0,0,1,263,Pass
+Pooja,78,90,82,0.0,1,0,250,Pass
